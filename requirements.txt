@@ -1,0 +1,13 @@
+torch
+transformers
+langchain==0.1.16
+langchain-community==0.0.33
+langchain-huggingface
+langchain-text-splitters
+faiss-cpu
+streamlit==1.32.0
+diffusers
+pypdf
+PyPDF2
+accelerate
+sentence-transformers
